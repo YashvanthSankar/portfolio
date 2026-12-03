@@ -1,11 +1,9 @@
 import Image from "next/image";
-import { EMAIL, NAME } from "@/data/site";
+import { NAME } from "@/data/site";
 
 const facts = [
-  { label: "Email", value: EMAIL, href: `mailto:${EMAIL}` },
   { label: "Based in", value: "Chennai, India" },
   { label: "Studying", value: "BTech + MTech CS, IIITDM Kancheepuram, 2024–2029" },
-  { label: "CGPA", value: "9.32" },
   { label: "Status", value: "Open to work" },
 ];
 
@@ -25,15 +23,7 @@ export function About() {
             {facts.map((f) => (
               <div key={f.label} className="grid grid-cols-[6.5rem_minmax(0,1fr)] gap-4">
                 <dt className="small text-muted">{f.label}</dt>
-                <dd className="small">
-                  {f.href ? (
-                    <a href={f.href} className="link break-all">
-                      {f.value}
-                    </a>
-                  ) : (
-                    f.value
-                  )}
-                </dd>
+                <dd className="small">{f.value}</dd>
               </div>
             ))}
           </dl>

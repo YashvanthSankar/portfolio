@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 type Theme = "light" | "dark";
 
@@ -18,10 +18,17 @@ function current(): Theme {
   return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
 }
 
+/** Keep the browser chrome (theme-color) in step with the page. */
+export function syncThemeColor() {
+  const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+  if (meta) meta.content = current() === "light" ? "#ffffff" : "#000000";
+}
+
 /** Flip the theme and remember it. Also used by the command menu. */
 export function toggleTheme() {
   const next: Theme = current() === "dark" ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", next);
+  syncThemeColor();
   try {
     localStorage.setItem("theme", next);
   } catch {
@@ -39,6 +46,7 @@ export function toggleTheme() {
 export function ThemeToggle() {
   /* `null` on the server and during hydration, so the label never lies. */
   const theme = useSyncExternalStore(subscribe, current, () => null);
+  useEffect(syncThemeColor, []);
 
   const next = theme === "dark" ? "Light" : "Dark";
 

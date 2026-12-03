@@ -45,11 +45,11 @@ export function Work() {
                   </a>
                 )}
                 <p className="measure mt-3">{p.description}</p>
-                <p className="small measure mt-3 text-muted">{p.tags.join(", ")}</p>
+                {p.tags.length > 0 && <p className="small measure mt-3 text-muted">{p.tags.join(", ")}</p>}
                 <p className="small mt-3 flex gap-5">
                   {p.live && (
                     <a href={p.live} target="_blank" rel="noopener noreferrer" className="link">
-                      Live site
+                      {p.live.includes("play.google") ? "Google Play" : "Live site"}
                     </a>
                   )}
                   {p.github && (

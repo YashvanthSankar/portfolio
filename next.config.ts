@@ -3,13 +3,16 @@ import type { NextConfig } from "next";
 /**
  * Content Security Policy.
  * - 'unsafe-inline' on script-src is needed for the Next.js inline bootstrap,
- *   the theme script and the JSON-LD <script>. 'unsafe-eval' for Vercel Analytics.
+ *   the theme script and the JSON-LD <script>. 'unsafe-eval' only in
+ *   `next dev`, whose hot reload needs it; production never evals.
  * - Google Fonts (via next/font) self-hosts, but the origins stay allowed.
  * - Vercel Insights endpoint is va.vercel-scripts.com + vitals.vercel-insights.com.
  */
+const isProd = process.env.NODE_ENV === "production";
+
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://va.vercel-scripts.com",
+  `script-src 'self' 'unsafe-inline'${isProd ? "" : " 'unsafe-eval'"} https://va.vercel-scripts.com`,
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "img-src 'self' data: blob: https:",
   "font-src 'self' data: https://fonts.gstatic.com",
@@ -20,8 +23,6 @@ const csp = [
   "object-src 'none'",
   "upgrade-insecure-requests",
 ].join("; ");
-
-const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
   /* The résumé lives in github.com/YashvanthSankar/resume and is published

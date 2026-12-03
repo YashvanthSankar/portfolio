@@ -2,6 +2,15 @@ import type { Project } from "./types";
 
 export const projects: Project[] = [
   {
+    title: "Sagar Prahari",
+    kind: "Government of India campaign app · Play Store",
+    year: "2026",
+    description:
+      "The official app of Swachh Sagar, Surakshit Sagar 5.0, the national coastal-cleanup campaign run by MoES, NIOT and NCCR. Built its core with a team of five; it carried the campaign from 12 to 19 September 2026: 231 cleanups across 13 states and 15 lakh ocean-conservation pledges.",
+    tags: ["Expo", "React Native"],
+    live: "https://play.google.com/store/apps/details?id=com.swachhsagar.release",
+  },
+  {
     title: "Project Doppler",
     kind: "Internship at Random Walk · computer vision",
     year: "2026",

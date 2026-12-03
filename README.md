@@ -36,7 +36,8 @@ with a language filter.
 
 No animation library, no WebGL, no UI kit. Almost everything is a server
 component; the only client code is the theme switch, the phone menu, the
-Chennai clock, the contact form and the `/work` filter.
+command menu, the hero's effects, the Chennai clock, the contact form and
+the `/work` filter.
 
 ## Running it
 

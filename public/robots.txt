@@ -3,7 +3,6 @@ Allow: /
 
 # Block access to sensitive/internal files
 Disallow: /api/
-Disallow: /_next/
 Disallow: /scripts/
 
 # Allow all major search engines

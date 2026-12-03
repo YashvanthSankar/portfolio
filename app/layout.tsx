@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { NAME, ROLE, SITE_URL } from "@/data/site";
+import { NAME, ROLE, SITE_URL, X_HANDLE } from "@/data/site";
 import { profileUrls } from "@/data/socials";
 import { CommandPalette } from "@/components/command-palette";
 
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    creator: "@yashvanths19",
+    creator: `@${X_HANDLE}`,
   },
   robots: {
     index: true,

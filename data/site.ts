@@ -10,4 +10,6 @@ export const EMAIL = "yashvanthsankar@gmail.com";
 
 export const GITHUB_URL = "https://github.com/YashvanthSankar";
 
+export const X_HANDLE = "yashvanths19";
+
 export const RESUME_URL = "/YashvanthS_Resume.pdf";

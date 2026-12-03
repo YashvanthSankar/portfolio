@@ -14,7 +14,7 @@ export interface NowItem {
 export const now: NowItem[] = [
   {
     title: "Promptli",
-    role: "Developer",
+    role: "Founding engineer",
     detail: "Building the lead-capture and conversion surface for promptli.com — voice AI agents that actually convert.",
     href: "https://promptli.com",
   },

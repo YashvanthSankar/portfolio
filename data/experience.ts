@@ -3,21 +3,21 @@ import type { Experience } from "./types";
 export const experience: Experience[] = [
   {
     type: "work",
+    period: "Feb 2026 – present",
+    title: "Founding Engineer",
+    organization: "Promptli · Toronto, remote",
+    description:
+      "Building a voice-AI receptionist on LiveKit Agents and the OpenAI Realtime API handling inbound and outbound calls over Twilio SIP, with 14 function-calling tools wired into self-hosted Cal.com and a 21-table Convex data layer.",
+    tags: ["LiveKit", "OpenAI Realtime", "Twilio SIP", "Convex", "AWS Lightsail", "Docker"],
+  },
+  {
+    type: "work",
     period: "Jun – Aug 2026",
     title: "Artificial Intelligence Intern",
     organization: "Random Walk · Chennai",
     description:
-      "Built Project Doppler: a head-tracked display that re-renders a Gaussian-splat scene from the viewer's position, with a photo-to-3D pipeline on a Modal GPU.",
+      "Built Project Doppler (in Selected work) end to end: the in-browser head tracking and off-axis renderer, and the FastAPI and Modal GPU service that turns photos into 3D scenes.",
     tags: ["TypeScript", "Three.js", "MediaPipe", "FastAPI", "Docker"],
-  },
-  {
-    type: "work",
-    period: "Feb – Sep 2026",
-    title: "Founding Engineer",
-    organization: "Promptli · Toronto, remote",
-    description:
-      "Built a voice-AI receptionist on LiveKit Agents and the OpenAI Realtime API handling inbound and outbound calls over Twilio SIP, with 14 function-calling tools wired into self-hosted Cal.com and a 21-table Convex data layer.",
-    tags: ["LiveKit", "OpenAI Realtime", "Twilio SIP", "Convex", "AWS Lightsail", "Docker"],
   },
   {
     type: "work",
@@ -34,6 +34,6 @@ export const experience: Experience[] = [
     title: "BTech + MTech in Computer Science",
     organization: "IIITDM Kancheepuram",
     description:
-      "Integrated dual degree with a focus on software engineering, AI/ML and full-stack development. CGPA 9.32, highest in the cohort.",
+      "Integrated dual degree with a focus on software engineering, AI/ML and full-stack development. CGPA 9.32.",
   },
 ];

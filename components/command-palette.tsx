@@ -70,7 +70,7 @@ export function CommandPalette() {
         },
       },
       { id: "email", label: "Write an email", hint: "Opens your mail app", keywords: "contact hire", run: go(`mailto:${EMAIL}`) },
-      { id: "resume", label: "Download résumé", hint: "PDF", keywords: "resume cv", run: go(RESUME_URL) },
+      { id: "resume", label: "Résumé", hint: "PDF", keywords: "resume cv", run: go(RESUME_URL) },
       ...socials
         .filter((s) => !s.noBlank)
         .map((s) => ({ id: `social-${s.name}`, label: s.name, hint: "Opens in a new tab", run: out(s.href) })),
